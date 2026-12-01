@@ -1,0 +1,1 @@
+iteration 1	added ?invincible=1 test mode (no HP loss or death, hit flicker still shows, damageTaken accumulates) and exposed invincible/damageTaken/bossSpawned/eliteSpawned in window.__game; normal play unchanged	errors: none	evidence/iteration-1-play.png, evidence/iteration-1-invincible.png, evidence/iteration-1-normal.png

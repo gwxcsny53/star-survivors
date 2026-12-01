@@ -1,0 +1,20 @@
+L1	pass	evidence/figures.png	Deep-space neon vector look: deep blue-black field, cyan-white player, magenta/orange threats, gold XP, green heal; each enemy has its own silhouette; all shapes drawn, no emoji.
+L2	pass	evidence/nearest-game.txt	Vampire Survivors gives the horde and level-up rhythm; Brotato gives the readable vector direction; no name, art, characters or UI copied.
+L3	pass	evidence/play.png	2D top-down canvas, camera follows the ship with a fixed rotation, 1280x720 logical canvas scaled to fit the window.
+F1	pass	evidence/title.png	Start screen: title 星际幸存者, controls, 开始游戏 button; Enter or click starts the run.
+F2	pass	evidence/play.png	WASD/arrow movement with camera follow; auto-fire at the nearest enemy; XP crystals drop and magnetize within the pickup radius.
+F3	pass	evidence/figures.png	Four enemy kinds with distinct attacks and silhouettes: swarm chase, shooter projectile, charger telegraph/dash, elite/boss radial bullets; timed spawn ramp and stat growth.
+F4	pass	evidence/play.png	HP bar, XP bar, level, survival time and kills in the HUD; contact/projectile damage sets i-frames, ship flicker, red vignette and screen shake (index.html:651).
+F5	pass	index.html:819	rollUpgrades returns three distinct choices; level 2 forces a multishot card; click or 1/2/3 via chooseUpgrade; cards and visible effects in drawLevelUp (index.html:1515).
+F6	pass	index.html:247	endRun switches to over/results; drawResultsScreen (index.html:1550) shows time, kills, level and upgrade stacks; R/click restarts via restart (index.html:240).
+F7	pass	index.html:1655	window.__game is a read-only snapshot with invincible/damageTaken/bossSpawned/eliteSpawned; ?seed is read at index.html:51 and ?invincible=1 at index.html:44; the page loads only config.js and uses no CDN or network resources.
+S1	pass	index.html:327	Movement and auto-fire live in updatePlay; fireAt at index.html:428 builds the volley toward the nearest enemy.
+S2	pass	index.html:472	spawnEnemy sets each kind's stats; updateEnemies (index.html:559) runs chase, keep-distance fire, telegraph/dash and boss radial/summon behaviour; elite wave at index.html:529.
+S3	pass	index.html:805	openLevelUp, rollUpgrades, chooseUpgrade and applyUpgrade implement the paused three-choice level-up.
+S4	pass	index.html:651	damagePlayer sets invulnerability, hit flash and screen shake; the HUD is drawn at index.html:1370.
+S5	pass	index.html:1370	HUD, title screen (index.html:1407), results screen (index.html:1550) and restart (index.html:240).
+S6	pass	config.js:49	Elite wave at 300 s, boss at 540 s, victory at 600 s; spawn ramp and enemy HP/damage growth in config.js.
+S7	pass	index.html:1655	window.__game exposes scene, player HP/position, level, xp, kills, elapsed, enemy counts, seen enemy types, invincible, damageTaken, bossSpawned and eliteSpawned; ?seed at index.html:51 and ?invincible=1 at index.html:44.
+S8	not_assessed	-	The small check plays about 3.2 s and measured a 0.015 ms mean step time (0.400 ms slowest) over 190 steps; a continuous 3-minute run was not measured, so smoothness over the full target remains for the person's play.
+M1	pass	evidence/play.png	Start screen, movement/auto-fire teaching, swarm chase, magnetized XP and the first level-up with a forced multishot card are built; the first shooter joins at 45 s in pickType.
+C1	pass	config.js:49	Shooters at 45 s, chargers at 150 s, elite at 300 s, boss at 540 s, victory at 600 s; enemy HP/damage ramp and damagePlayer i-frames, red flash and shake are built; death ends the run.

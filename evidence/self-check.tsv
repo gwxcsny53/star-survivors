@@ -1,0 +1,47 @@
+time	2026-11-12 10:38:47
+keep	lines	0	pinned	0
+briefword	2D	unlisted
+briefword	survivors	unlisted
+checklist	L1	unlisted	-	Look: 深空霓虹、清晰矢量；2D 俯视星空战场，飞船与敌人是带细亮边的几何剪影；背景是深蓝黑（低对比、安静），玩家冷白＋青色（最亮），敌人品红/橙红（威胁），经验晶体金色，治疗绿色；每种敌人独有剪影（虫群小箭、射手六角炮台、重甲宽楔、首领环形核心）；细节放在轮廓、引擎光带和弹道拖尾，背景只留缓慢漂移的星云与星点；统一细描边＋柔和辉光，无 emoji、无纯色圆点。*(provisional)*	
+checklist	L2	unlisted	-	References: Vampire Survivors（自动攻击＋人海压力＋升级三选一的节奏；只取类型节奏，不取名称/美术/角色/UI）· Brotato（高可读性矢量与短局压力；方向参考）*(guessed — Brotato)*	
+checklist	L3	unlisted	-	View: 2D 俯视 · Camera: 镜头跟随玩家，固定旋转，1280×720 逻辑画布等比缩放到窗口；相机不旋转、不缩放。*(provisional)*	
+checklist	F1	unlisted	-	开始界面：标题《星际幸存者》、操作说明、“开始游戏”按钮；Enter 或点击开始。	
+checklist	F2	unlisted	-	玩家飞船 WASD/方向键移动，镜头跟随；自动朝最近敌人开火，击杀掉落经验晶体并自动吸取。	
+checklist	F3	unlisted	-	4 种攻击方式不同的敌人（种类下限 4）：直线追击虫群、远程射手、重甲冲刺、精英/首领（环形弹幕）；随时间加入，数量与强度上升。	
+checklist	F4	unlisted	-	生命值、碰撞/子弹伤害、短暂无敌闪烁与红屏/震屏反馈；HUD 显示生命条、经验条、等级、存活时间、击杀数。	
+checklist	F5	unlisted	-	升级暂停并给出 3 个随机强化（射速、伤害、多重弹道、穿透、移速、拾取范围、最大生命/回血、环绕护盾），鼠标或 1/2/3 选择，强化效果可见。	
+checklist	F6	unlisted	-	10:00 胜利；死亡/胜利结算显示存活时间、击杀、等级、已获强化；R 或点击重新开始。	
+checklist	F7	unlisted	-	离线单文件夹构建，无外部 CDN/网络；`window.__game` 只读测试状态与 `?seed=数字` 固定种子。	
+checklist	S1	unlisted	-	移动与自动攻击 · in the slice	
+checklist	S2	unlisted	-	敌人波次与四种行为（虫群/射手/重甲/精英·首领） · in the slice	
+checklist	S3	unlisted	-	经验、升级与三选一强化 · in the slice	
+checklist	S4	unlisted	-	生命、受伤、无敌帧与屏幕反馈 · in the slice	
+checklist	S5	unlisted	-	HUD、开始/结算界面与重开 · in the slice	
+checklist	S6	unlisted	-	10 分钟计时、精英/首领波次与胜利判定 · in the slice	
+checklist	S7	unlisted	-	随机种子与 `window.__game` 测试钩子 · in the slice	
+checklist	S8	unlisted	-	离线构建与 3 分钟以上流畅性 · in the slice *(inferred (strong))*	
+checklist	M1	unlisted	-	开始界面：标题《星际幸存者》、操作说明与“开始游戏”按钮，Enter 或点击进入。开局飞船在星空中央，只教两件事：WASD/方向键移动，武器自动朝最近敌人开火。0:00–0:20 小型虫群从边缘直线追来，击杀后金色经验晶体飞向飞船，经验条第一次填满；约 0:20 游戏暂停，三张强化卡出现（鼠标或 1/2/3），第一级的三张里保底有一张“多重弹道”；选中后立刻看到双发子弹——钩子第一次兑现。0:45 左右第一个远程射手加入，玩家第一次需要边移动边躲子弹；第一分钟在“我变强了，但敌人也变多了”的节奏里结束。*(inferred (strong))*	
+checklist	C1	unlisted	-	0:45–1:30 第一波真正的麻烦：远程射手与虫群同时出现，逼玩家离开原地；约 2:30 重甲冲刺单位加入，5:00 精英波次，9:00 首领登场，10:00 仍存活即胜利。敌人数量、生命和伤害随时间上升；碰到敌人或中弹扣血，受伤后有约 0.8 秒无敌闪烁、红屏与震屏。死亡即结束本局，结算后从零重开（无局外成长）。*(provisional)*	
+browser	HeadlessChrome/158.0.8127.18
+scene	play	0	title
+scene	play	1	play
+digits	log	22px "Noto Sans SC", "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", "Source Han Sans SC", sans-serif	tabular	0
+digits	log	18px "Noto Sans SC", "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", "Source Han Sans SC", sans-serif	tabular	0
+digits	log	bold 28px "Noto Sans SC", "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", "Source Han Sans SC", sans-serif	tabular	0
+digits	log	600 22px "Noto Sans SC", "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", "Source Han Sans SC", sans-serif	tabular	0
+digits	log	bold 22px "Noto Sans SC", "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", "Source Han Sans SC", sans-serif	tabular	0
+digits	log	17px "Noto Sans SC", "PingFang SC", "Microsoft YaHei", "Hiragino Sans GB", "Source Han Sans SC", sans-serif	tabular	0
+measure	step-time	play	0.015	0.400	190
+lane	play	stop	3.2	221
+uncaught	play	0
+text	play	canvas	24,25,65,47	28.5	15.27	inside	生命
+text	play	canvas	343,28,440,45	24.0	14.77	inside	100 / 100
+text	play	canvas	564,20,715,49	37.5	18.57	inside	存活 00:03
+text	play	canvas	1187,25,1255,49	30.0	15.58	inside	击杀 1
+text	play	canvas	24,674,93,698	30.0	16.84	inside	等级 1
+text	play	canvas	1206,678,1256,694	24.0	16.68	inside	0 / 5
+text	play	canvas	420,601,860,623	31.5	12.54	inside	WASD / 方向键移动 · 武器自动瞄准最近敌人
+text	play	canvas	492,632,787,652	28.5	8.84	inside	拾取金色晶体升级 · 被撞会受伤
+screen	play	drawn
+shot	play	prototypes/star-survivors/evidence/play.png
+responds	changed	4
